@@ -1,6 +1,6 @@
   # Hi, I'm Alina! 👋
 
-**Frontend Developer · OPEN TO WORK React · & TypeScript · FinTech**
+**Frontend Developer · OPEN TO WORK · React & TypeScript · FinTech**
 
 📍 Saint Petersburg, Russia · Open to relocation
 
