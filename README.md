@@ -8,11 +8,11 @@
 
 ## 👩‍💻 About Me
 
-I'm a frontend developer with over 2.5 years of commercial experience, including the development of digital banking products at T-Bank.
+Frontend developer with over 2.5 years of commercial experience, including the development of digital banking products at T-Bank.
 
-I hold a bachelor's degree in Information Management, which gives me a background in both business processes and software development.
+My academic background in Information Management brings together an understanding of business processes and software development.
 
-I'm interested in frontend architecture, product development, and AI-assisted software engineering. I value open technical discussions, knowledge sharing, and continuous learning.
+My professional interests include frontend architecture, product development, and AI-assisted software engineering. I value open technical discussions, knowledge sharing, and continuous learning.
 
 Currently open to new career opportunities and international relocation.
 
