@@ -80,12 +80,7 @@ Web Development Program
 
 ## ✨ Beyond Coding
 
-Outside of software development:
-
-- 🏎️ I run a Formula 1 blog.
-- 🖨️ I enjoy experimenting with 3D printing.
-- 🏐 I play beach volleyball.
-- 🇪🇸 I'm learning Spanish.
+Outside of work, I run a Formula 1 blog on Instagram with over 15,000 followers, experiment with 3D printing, play beach volleyball, and study Spanish.
 
 ## Let's Connect
 
